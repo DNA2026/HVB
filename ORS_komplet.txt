@@ -1,87 +1,249 @@
-ID	Inzerát	Kraj	Manda (km)	Jelínek (PHA) (km)	Flieger (km)	Motl (km)	Pechanová (SČ) (km)	Modrý (km)	Havlík (km)	Šišková (km)	Zelík (PHA) (km)	Reindlová (km)	Malík (km)	Trefilová (km)	Marešková (km)	Jelínek (PLZ) (km)	Pechanová (km)	Seidlová (km)	Kalkus (km)	Růžička (km)	Zelík (SČ) (km)	Gorash (km)	Pechanová (KV) (km)
-1	Praha, Vysočany, okres Praha, kraj Hlavní město Praha	hlavni mesto praha	8.5	23.3	19.7	15.1	43.6	26.8	20.6	19.5	17.3	13.9	12.2	4.4									
-2	Praha, Vysočany, okres Praha, kraj Hlavní město Praha	hlavni mesto praha	8.5	23.3	19.7	15.1	43.6	26.8	20.6	19.5	17.3	13.9	12.2	4.4									
-3	Praha, okres Praha, kraj Hlavní město Praha	hlavni mesto praha	1.5	11.7	11.2	12.8	35.2	19.9	24.1	24.0	9.7	6.4	8.6	11.3									
-4	Veselí nad Lužnicí, okres Tábor, kraj Jihočeský	jihocesky kraj													103.2	104.8	60.8						
-5	Žeravice, okres Hodonín, kraj Jihomoravský	jihomoravsky kraj																					
-6	Těšany, okres Brno-venkov, kraj Jihomoravský	jihomoravsky kraj																					
-7	Praha, okres Praha, kraj Hlavní město Praha	hlavni mesto praha	1.5	11.7	11.2	12.8	35.2	19.9	24.1	24.0	9.7	6.4	8.6	11.3									
-8	Praha, okres Praha, kraj Hlavní město Praha	hlavni mesto praha	1.5	11.7	11.2	12.8	35.2	19.9	24.1	24.0	9.7	6.4	8.6	11.3									
-9	Benešov, okres Benešov, kraj Středočeský	stredocesky kraj	46.2	46.1	59.2		78.8	62.4	30.4	68.3				53.9	113.6	115.2	132.1	148.1	104.9	104.9	53.3		
-10	Kutná Hora, okres Kutná Hora, kraj Středočeský	stredocesky kraj	80.2	88.7	93.8		119.2	102.9	47.5	89.9				75.5	202.1	168.3	184.7	60.6	106.9	106.9	92.6		
-11	Příbram, okres Příbram, kraj Středočeský	stredocesky kraj	64.2	53.0	65.5		44.4	68.8	72.3	88.3				75.6	44.7	48.9	73.8	172.0	124.9	124.9	64.9		
-12	Zbečno, okres Rakovník, kraj Středočeský	stredocesky kraj	65.7	72.0	59.3		56.6	50.7	89.8	66.8				71.1	94.7	101.8	182.4	183.4	81.1	81.1	64.7		
-13	Mělník, okres Mělník, kraj Středočeský	stredocesky kraj	49.7	62.0	57.8		80.5	64.3	61.4	27.1				40.6	163.4	170.5	177.2	146.1	14.7	14.7	58.9		
-14	Hřebeč, okres Kladno, kraj Středočeský	stredocesky kraj	32.7	39.0	26.3		24.9	17.7	56.8	32.2				38.1	125.2	132.3	149.4	150.3	56.2	56.2	31.7		
-15	Kolín, okres Kolín, kraj Středočeský	stredocesky kraj	69.2	77.7	82.8		108.2	91.9	48.2	79.0				64.5	191.1	168.5	184.9	58.8	96.0	96.0	81.6		
-16	Těšany, okres Brno-venkov, kraj Jihomoravský	jihomoravsky kraj																					
-17	Brno, okres Brno-město, kraj Jihomoravský	jihomoravsky kraj																					
-18	Dolní Olešnice, okres Trutnov, kraj Královéhradecký	kralovehradecky kraj																52.8					
-19	Jičín, okres Jičín, kraj Královéhradecký	kralovehradecky kraj																51.0					
-20	Holohlavy, okres Hradec Králové, kraj Královéhradecký	kralovehradecky kraj																1.7					
-21	Otročín, okres Karlovy Vary, kraj Karlovarský	karlovarsky kraj																				20.8	47.6
-22	Praha, okres Praha, kraj Hlavní město Praha	hlavni mesto praha	1.5	11.7	11.2	12.8	35.2	19.9	24.1	24.0	9.7	6.4	8.6	11.3									
-23	Praha, okres Praha, kraj Hlavní město Praha	hlavni mesto praha	1.5	11.7	11.2	12.8	35.2	19.9	24.1	24.0	9.7	6.4	8.6	11.3									
-24	Kladno, okres Kladno, kraj Středočeský	stredocesky kraj	32.7	39.0	26.3		24.9	17.7	56.8	32.2				38.1	125.2	132.3	149.4	150.3	56.2	56.2	31.7		
-25	Lysá nad Labem, okres Nymburk, kraj Středočeský	stredocesky kraj	43.0	51.5	51.2		82.1	65.7	39.4	48.2				33.8	164.9	152.6	169.0	87.2	49.5	49.5	55.4		
-26	Násedlovice, okres Hodonín, kraj Jihomoravský	jihomoravsky kraj																					
-27	Červený Kostelec, okres Náchod, kraj Královéhradecký	kralovehradecky kraj																49.4					
-28	Náchod, okres Náchod, kraj Královéhradecký	kralovehradecky kraj																46.1					
-29	Plánice, okres Klatovy, kraj Plzeňský	plzensky kraj													16.1	16.9	64.4						126.2
-30	Mladá Boleslav, okres Mladá Boleslav, kraj Středočeský	stredocesky kraj	61.4	71.2	71.0		94.9	78.1	62.8	68.0				53.6	177.8	172.3	188.6	101.2	57.0	57.0	75.0		
-31	Brno, okres Brno-město, kraj Jihomoravský	jihomoravsky kraj																					
-32	Otnice, okres Vyškov, kraj Jihomoravský	jihomoravsky kraj																					
-33	Žďár nad Sázavou, okres Žďár nad Sázavou, kraj Vysočina	kraj vysocina																					
-34	Stará Lysá, okres Nymburk, kraj Středočeský	stredocesky kraj	42.3	52.0	51.8		75.8	59.0	43.6	48.9				34.4	158.7	153.1	169.5	91.4	45.9	45.9	55.9		
-35	Nový Šaldorf-Sedlešovice, okres Znojmo, kraj Jihomoravský	jihomoravsky kraj																					
-36	Hradec Králové, okres Hradec Králové, kraj Královéhradecký	kralovehradecky kraj																1.7					
-37	Plzeň, okres Plzeň-město, kraj Plzeňský	plzensky kraj													36.4	43.5	107.1						78.3
-38	Praha, Krč, okres Praha, kraj Hlavní město Praha	hlavni mesto praha	6.9	9.6	14.6	10.7	40.1	23.7	22.0	29.1	13.5	2.8	6.4	16.3									
-39	Jindřichův Hradec, okres Jindřichův Hradec, kraj Jihočeský	jihocesky kraj													131.6	133.1	88.1						
-40	Chotoviny, okres Tábor, kraj Jihočeský	jihocesky kraj													99.4	101.0	96.3						
-41	Hrušovany u Brna, okres Brno-venkov, kraj Jihomoravský	jihomoravsky kraj																					
-42	Jeseník, okres Jeseník, kraj Olomoucký	olomoucky kraj																					
-43	Mělník, okres Mělník, kraj Středočeský	stredocesky kraj	49.7	62.0	57.8		80.5	64.3	61.4	27.1				40.6	163.4	170.5	177.2	146.1	14.7	14.7	58.9		
-44	Březina, okres Jindřichův Hradec, kraj Jihočeský	jihocesky kraj													131.6	133.1	88.1						
-45	Straky, okres Nymburk, kraj Středočeský	stredocesky kraj	53.9	62.4	67.5		92.9	76.6	43.3	63.7				49.2	175.8	163.5	179.9	69.6	68.1	68.1	66.3		
-46	Hodonín, okres Blansko, kraj Jihomoravský	jihomoravsky kraj																					
-47	Praha, Velká Chuchle, okres Praha, kraj Hlavní město Praha	hlavni mesto praha	11.7	8.6	14.3	16.1	33.9	17.5	26.6	35.8	12.4	5.8	11.9	23.1									
-48	Praha, Velká Chuchle, okres Praha, kraj Hlavní město Praha	hlavni mesto praha	11.7	8.6	14.3	16.1	33.9	17.5	26.6	35.8	12.4	5.8	11.9	23.1									
-49	Mšeno, okres Mělník, kraj Středočeský	stredocesky kraj	49.7	62.0	57.8		80.5	64.3	61.4	27.1				40.6	163.4	170.5	177.2	146.1	14.7	14.7	58.9		
-50	Blatnička, okres Hodonín, kraj Jihomoravský	jihomoravsky kraj																					
-51	Klatovy, okres Klatovy, kraj Plzeňský	plzensky kraj													27.5	34.7	78.9						113.2
-52	Cerhovice, okres Beroun, kraj Středočeský	stredocesky kraj	59.0	60.6	47.7		26.9	43.3	78.5	78.8				66.6	64.1	71.2	103.1	172.0	109.6	109.6	53.2		
-53	Praha, Vinoř, okres Praha, kraj Hlavní město Praha	hlavni mesto praha	16.1	28.0	25.4	19.8	49.4	32.5	23.6	19.9	26.5	22.6	19.6	7.3									
-54	Praha 9, Kbely, okres Praha, kraj Hlavní město Praha	hlavni mesto praha	7.6	19.9	19.3	15.8	43.3	26.5	20.4	19.8	16.3	13.0	11.3	4.8									
-55	Mladá Boleslav, okres Mladá Boleslav, kraj Středočeský	stredocesky kraj	61.4	71.2	71.0		94.9	78.1	62.8	68.0				53.6	177.8	172.3	188.6	101.2	57.0	57.0	75.0		
-56	Vráž, okres Písek, kraj Jihočeský	jihocesky kraj													51.3	52.9	21.2						
-57	Nová Bystřice, okres Jindřichův Hradec, kraj Jihočeský	jihocesky kraj													131.6	133.1	88.1						
-58	KARVINÁ, okres Karviná, kraj Moravskoslezský	moravskoslezsky kraj																					
-59	Frýdlant, okres Liberec, kraj Liberecký	liberecky kraj								139.0									95.4	95.4			
-60	Kladno, okres Chrudim, kraj Pardubický	stredocesky kraj	32.7	39.0	26.3		24.9	17.7	56.8	32.2				38.1	125.2	132.3	149.4	150.3	56.2	56.2	31.7		
-61	Benešov nad Ploučnicí, okres Děčín, kraj Ústecký	ustecky kraj								73.1									45.2	45.2			
-62	Liběšice, okres Litoměřice, kraj Ústecký	ustecky kraj								48.4									23.5	23.5			
-63	Heřmanice, okres Havlíčkův Brod, kraj Vysočina	kraj vysocina																					
-64	Kaliště, okres Jihlava, kraj Vysočina	kraj vysocina																					
-65	Rozvadov, okres Tachov, kraj Plzeňský	plzensky kraj													100.4	107.5	171.2						50.8
-66	Praha, Horní Počernice, okres Praha, kraj Hlavní město Praha	hlavni mesto praha	15.4	27.2	27.6	15.6	57.7	41.4	18.2	24.8	31.1	21.8	18.8	10.3									
-67	Hodonín, okres Blansko, kraj Jihomoravský	jihomoravsky kraj																					
-68	Praha, Nové Město, okres Praha, kraj Hlavní město Praha	hlavni mesto praha	2.9	11.5	11.1	12.8	35.0	19.8	24.1	23.8	9.6	6.2	8.6	11.1									
-69	Praha, Smíchov, okres Praha, kraj Hlavní město Praha	hlavni mesto praha	5.0	9.8	7.7	15.9	32.1	16.9	27.2	28.6	6.7	5.6	11.6	15.9									
-70	Karviná, okres Karviná, kraj Moravskoslezský	moravskoslezsky kraj																					
-71	Postřekov, okres Domažlice, kraj Plzeňský	plzensky kraj													68.6	75.7	120.6						69.5
-72	Divišov, okres Benešov, kraj Středočeský	stredocesky kraj	46.2	46.1	59.2		78.8	62.4	30.4	68.3				53.9	113.6	115.2	132.1	148.1	104.9	104.9	53.3		
-73	Malíkovice, okres Kladno, kraj Středočeský	stredocesky kraj	48.1	54.4	41.7		39.1	33.1	72.3	41.2				54.7	140.6	147.8	164.8	160.1	55.4	55.4	47.2		
-74	Roudnice nad Labem, okres Litoměřice, kraj Ústecký	ustecky kraj								28.2									10.8	10.8			
-75	Březnice, okres Tábor, kraj Jihočeský	jihocesky kraj													85.5	87.1	30.2						
-76	Havířov, okres Karviná, kraj Moravskoslezský	moravskoslezsky kraj																					
-77	Beroun, okres Beroun, kraj Středočeský	stredocesky kraj	33.6	35.2	22.3		3.0	18.0	53.1	53.4				41.3	87.8	95.0	120.7	146.6	84.2	84.2	27.8		
-78	Nové Město, okres Hradec Králové, kraj Královéhradecký	kralovehradecky kraj																1.7					
-79	Praha, Letňany, okres Praha, kraj Hlavní město Praha	hlavni mesto praha	12.1	25.1	21.2	16.9	45.1	28.3	22.4	17.7	22.3	19.8	16.8	1.6									
-80	Mladá Boleslav, okres Mladá Boleslav, kraj Středočeský	stredocesky kraj	61.4	71.2	71.0		94.9	78.1	62.8	68.0				53.6	177.8	172.3	188.6	101.2	57.0	57.0	75.0		
-81	Sokolov, okres Sokolov, kraj Karlovarský	karlovarsky kraj																				2.3	31.4
-82	Mírov, okres Šumperk, kraj Olomoucký	olomoucky kraj																					
-83	Grygov, okres Olomouc, kraj Olomoucký	olomoucky kraj																					
-84	Mníšek pod Brdy, okres Praha-západ, kraj Středočeský	stredocesky kraj	32.0	20.8	33.3		52.9	36.6	40.1	56.1				43.4	80.2	81.8	98.1	139.8	92.7	92.7	32.7		
-85	Most, okres Most, kraj Ústecký	ustecky kraj								77.5									67.0	67.0			
-86	Postoloprty, okres Louny, kraj Ústecký	ustecky kraj								65.8									70.1	70.1			
+ID	Inzerát	Kraj	Manda (km)	Jelínek (PHA) (km)	Flieger (km)	Motl (km)	Pechanová (SČ) (km)	Modrý (km)	Havlík (km)	Šišková (km)	Zelík (PHA) (km)	Reindlová (km)	Malík (km)	Trefilová (km)	Marešková (km)	Jelínek (PLZ) (km)	Seidlová (km)	Kalkus (km)	Růžička (km)	Pechanová (km)	Zelík (SČ) (km)	Pechanová (KV) (km)	Gorash (km)
+1	Praha, okres Praha, kraj Hlavní město Praha	hlavni mesto praha	1.5	11.7	11.2	12.8	35.2	19.9	24.1	24.0	9.7	6.4	8.6	11.3									
+2	Brno, okres Brno-město, kraj Jihomoravský	jihomoravsky kraj																					
+3	Prostějov, okres Prostějov, kraj Olomoucký	olomoucky kraj																					
+4	Kladno, okres Kladno, kraj Středočeský	stredocesky kraj	32.7	39.0	26.3		24.9	17.7	56.8	32.2				38.1	125.2	132.3	150.3	56.2	56.2	149.4	31.7		
+5	Praha, okres Praha, kraj Hlavní město Praha	hlavni mesto praha	1.5	11.7	11.2	12.8	35.2	19.9	24.1	24.0	9.7	6.4	8.6	11.3									
+6	Praha 10, okres Praha, kraj Hlavní město Praha	hlavni mesto praha	2.3	13.5	14.1	9.3	44.0	27.6	20.7	25.0	12.6	8.1	4.8	11.3									
+7	Mníšek pod Brdy, okres Praha-západ, kraj Středočeský	stredocesky kraj	32.0	20.8	33.3		52.9	36.6	40.1	56.1				43.4	80.2	81.8	139.8	92.7	92.7	98.1	32.7		
+8	Ježov, okres Hodonín, kraj Jihomoravský	jihomoravsky kraj																					
+9	Brno, okres Brno-město, kraj Jihomoravský	jihomoravsky kraj																					
+10	Ořechov, okres Brno-venkov, kraj Jihomoravský	jihomoravsky kraj																					
+11	Brno, okres Brno-město, kraj Jihomoravský	jihomoravsky kraj																					
+12	Popice, okres Břeclav, kraj Jihomoravský	jihomoravsky kraj																					
+13	Jičín, okres Jičín, kraj Královéhradecký	kralovehradecky kraj															51.0						
+14	Jičín, okres Jičín, kraj Královéhradecký	kralovehradecky kraj															51.0						
+15	Jičín, okres Jičín, kraj Královéhradecký	kralovehradecky kraj															51.0						
+16	Jičín, okres Jičín, kraj Královéhradecký	kralovehradecky kraj															51.0						
+17	Plzeň, okres Plzeň-město, kraj Plzeňský	plzensky kraj													36.4	43.5				107.1		78.3	
+18	Zbůch, okres Plzeň-sever, kraj Plzeňský	plzensky kraj													48.5	55.7				119.3		69.1	
+19	Praha, Prosek, okres Praha, kraj Hlavní město Praha	hlavni mesto praha	9.9	24.3	18.9	16.1	42.9	26.1	21.6	17.0	20.1	19.0	16.0	3.1									
+20	Praha, okres Praha, kraj Hlavní město Praha	hlavni mesto praha	1.5	11.7	11.2	12.8	35.2	19.9	24.1	24.0	9.7	6.4	8.6	11.3									
+21	Trutnov, okres Trutnov, kraj Královéhradecký	kralovehradecky kraj															51.0						
+22	Hradec Králové, okres Hradec Králové, kraj Královéhradecký	kralovehradecky kraj															1.7						
+23	Javornice, okres Rychnov nad Kněžnou, kraj Královéhradecký	kralovehradecky kraj															41.4						
+24	Dobruška, okres Rychnov nad Kněžnou, kraj Královéhradecký	kralovehradecky kraj															41.4						
+25	Praha, Malešice, okres Praha, kraj Hlavní město Praha	hlavni mesto praha	5.5	16.8	16.9	9.9	47.3	31.0	24.3	23.2	15.4	11.5	8.4	8.9									
+26	Ústí nad Labem, okres Ústí nad Labem, kraj Ústecký	ustecky kraj								69.8								59.2	59.2				
+27	Praha, okres Praha, kraj Hlavní město Praha	hlavni mesto praha	1.5	11.7	11.2	12.8	35.2	19.9	24.1	24.0	9.7	6.4	8.6	11.3									
+28	Babice nad Svitavou, okres Brno-venkov, kraj Jihomoravský	jihomoravsky kraj																					
+29	Brno, okres Brno-město, kraj Jihomoravský	jihomoravsky kraj																					
+30	Svatobořice-Mistřín, okres Hodonín, kraj Jihomoravský	jihomoravsky kraj																					
+31	Želešice, okres Brno-venkov, kraj Jihomoravský	jihomoravsky kraj																					
+32	Křelovice, okres Pelhřimov, kraj Vysočina	kraj vysocina																					
+33	Křelovice, okres Pelhřimov, kraj Vysočina	kraj vysocina																					
+34	Úněšov, okres Plzeň-sever, kraj Plzeňský	plzensky kraj													70.8	77.9				141.5		46.2	
+35	Praha 4, okres Praha, kraj Hlavní město Praha	hlavni mesto praha	6.4	9.8	14.8	9.5	40.3	23.9	20.8	28.6	13.6	3.0	5.3	15.9									
+36	Komorní Lhotka, okres Frýdek-Místek, kraj Moravskoslezský	moravskoslezsky kraj																					
+37	Nové Sady, okres Olomouc, kraj Olomoucký	olomoucky kraj																					
+38	Poleň, okres Klatovy, kraj Plzeňský	plzensky kraj													27.5	34.7				78.9		113.2	
+39	Dlouhá Ves, okres Havlíčkův Brod, kraj Vysočina	kraj vysocina																					
+40	Kouřim, okres Kolín, kraj Středočeský	stredocesky kraj	45.4	52.5	65.6		85.2	68.8	28.5	65.4				51.0	147.8	149.4	83.1	82.4	82.4	165.7	57.8		
+41	Rumburk, okres Děčín, kraj Ústecký	ustecky kraj								106.4								75.5	75.5				
+42	Praha, Karlín, okres Praha, kraj Hlavní město Praha	hlavni mesto praha	5.7	15.3	14.9	16.4	38.8	22.0	27.8	21.2	12.9	10.0	12.2	8.4									
+43	Praha, okres Praha, kraj Hlavní město Praha	hlavni mesto praha	1.5	11.7	11.2	12.8	35.2	19.9	24.1	24.0	9.7	6.4	8.6	11.3									
+44	Rokytnice v Orlických horách, okres Rychnov nad Kněžnou, kraj Královéhradecký	kralovehradecky kraj															58.7						
+45	Plzeň, okres Plzeň-město, kraj Plzeňský	plzensky kraj													36.4	43.5				107.1		78.3	
+46	Hradec Králové, okres Hradec Králové, kraj Královéhradecký	kralovehradecky kraj															1.7						
+47	Staré Město, okres Bruntál, kraj Moravskoslezský	moravskoslezsky kraj																					
+48	Praha 5, Stodůlky, okres Praha, kraj Hlavní město Praha	hlavni mesto praha	6.1	9.7	7.8	15.8	32.2	17.0	27.1	29.7	6.6	5.4	11.5	16.9									
+49	Praha, Stodůlky, okres Praha, kraj Hlavní město Praha	hlavni mesto praha	12.3	19.2	0.6	21.9	25.0	9.8	37.1	33.9	6.5	11.6	17.7	21.2									
+50	Miroslavské Knínice, okres Znojmo, kraj Jihomoravský	jihomoravsky kraj																					
+51	Břidličná, okres Bruntál, kraj Moravskoslezský	moravskoslezsky kraj																					
+52	Šumperk, okres Šumperk, kraj Olomoucký	olomoucky kraj																					
+53	Šumperk, okres Šumperk, kraj Olomoucký	olomoucky kraj																					
+54	Šternberk, okres Olomouc, kraj Olomoucký	olomoucky kraj																					
+55	Březová, okres Karlovy Vary, kraj Karlovarský	karlovarsky kraj																				47.6	20.8
+56	Červený Kostelec, okres Náchod, kraj Královéhradecký	kralovehradecky kraj															49.4						
+57	Praha 18, okres Praha, kraj Hlavní město Praha	hlavni mesto praha	12.7	24.9	20.7	18.0	44.7	27.8	23.5	15.4	21.8	20.6	17.9	1.3									
+58	Klatovy, okres Klatovy, kraj Plzeňský	plzensky kraj													27.5	34.7				78.9		113.2	
+59	Bystřice, okres Jičín, kraj Královéhradecký	kralovehradecky kraj															63.1						
+60	Jaroměř, okres Náchod, kraj Královéhradecký	kralovehradecky kraj															25.1						
+61	Praha, okres Praha, kraj Hlavní město Praha	hlavni mesto praha	1.5	11.7	11.2	12.8	35.2	19.9	24.1	24.0	9.7	6.4	8.6	11.3									
+62	Brno - Žabovřesky, okres Brno-město, kraj Jihomoravský	jihomoravsky kraj																					
+63	Brno - Žabovřesky, okres Brno-město, kraj Jihomoravský	jihomoravsky kraj																					
+64	Místo, okres Chomutov, kraj Ústecký	ustecky kraj								91.8								86.8	86.8				
+65	Praha, okres Praha, kraj Hlavní město Praha	hlavni mesto praha	1.5	11.7	11.2	12.8	35.2	19.9	24.1	24.0	9.7	6.4	8.6	11.3									
+66	Slavkov u Brna, okres Vyškov, kraj Jihomoravský	jihomoravsky kraj																					
+67	Praha, okres Praha, kraj Hlavní město Praha	hlavni mesto praha	1.5	11.7	11.2	12.8	35.2	19.9	24.1	24.0	9.7	6.4	8.6	11.3									
+68	Praha 4, Pankrác, okres Praha, kraj Hlavní město Praha	hlavni mesto praha	6.4	9.8	14.8	9.5	40.3	23.9	20.8	28.6	13.6	3.0	5.3	15.9									
+69	Bašť, okres Praha-východ, kraj Středočeský	stredocesky kraj	28.6	37.1	42.2		67.6	51.3	17.3	38.3				23.9	150.5	138.2	93.6	53.6	53.6	154.5	41.0		
+70	Hrachoviště, okres Jindřichův Hradec, kraj Jihočeský	jihocesky kraj													131.6	133.1				88.1			
+71	Žulová, okres Jeseník, kraj Olomoucký	olomoucky kraj																					
+72	Roudnice nad Labem, okres Litoměřice, kraj Ústecký	ustecky kraj								28.2								10.8	10.8				
+73	Dubí, okres Teplice, kraj Ústecký	ustecky kraj								70.4								59.9	59.9				
+74	Prosiměřice, okres Znojmo, kraj Jihomoravský	jihomoravsky kraj																					
+75	Veliš, okres Jičín, kraj Královéhradecký	kralovehradecky kraj															56.8						
+76	Letovice, okres Blansko, kraj Jihomoravský	jihomoravsky kraj																					
+77	Velké Němčice, okres Břeclav, kraj Jihomoravský	jihomoravsky kraj																					
+78	Trutnov, okres Trutnov, kraj Královéhradecký	kralovehradecky kraj															51.0						
+79	Davle, okres Praha-západ, kraj Středočeský	stredocesky kraj	26.4	28.1	15.2		17.4	9.5	45.9	46.2				34.1	100.2	107.4	139.4	77.1	77.1	138.5	20.6		
+80	Brno, okres Brno-město, kraj Jihomoravský	jihomoravsky kraj																					
+81	Mladá Boleslav, okres Mladá Boleslav, kraj Středočeský	stredocesky kraj	61.4	71.2	71.0		94.9	78.1	62.8	68.0				53.6	177.8	172.3	101.2	57.0	57.0	188.6	75.0		
+82	Horní Slavkov, okres Sokolov, kraj Karlovarský	karlovarsky kraj																				26.9	19.8
+83	Ostrava, okres Ostrava-město, kraj Moravskoslezský	moravskoslezsky kraj																					
+84	Třinec, okres Frýdek-Místek, kraj Moravskoslezský	moravskoslezsky kraj																					
+85	Těšetice, okres Olomouc, kraj Olomoucký	olomoucky kraj																					
+86	Smilovy Hory, okres Tábor, kraj Jihočeský	jihocesky kraj													116.7	118.3				113.1			
+87	Trpísty, okres Tachov, kraj Plzeňský	plzensky kraj													78.8	86.0				149.6		51.4	
+88	Kly, okres Mělník, kraj Středočeský	stredocesky kraj	49.7	62.0	57.8		80.5	64.3	61.4	27.1				40.6	163.4	170.5	146.1	14.7	14.7	177.2	58.9		
+89	Předklášteří, okres Brno-venkov, kraj Jihomoravský	jihomoravsky kraj																					
+90	Černovice, okres Blansko, kraj Jihomoravský	jihomoravsky kraj																					
+91	Jičín, okres Jičín, kraj Královéhradecký	kralovehradecky kraj															51.0						
+92	Hejtmánkovice, okres Náchod, kraj Královéhradecký	kralovehradecky kraj															79.7						
+93	Kaliště, okres Jihlava, kraj Vysočina	kraj vysocina																					
+94	Trpísty, okres Tachov, kraj Plzeňský	plzensky kraj													78.8	86.0				149.6		51.4	
+95	Klatovy, okres Klatovy, kraj Plzeňský	plzensky kraj													27.5	34.7				78.9		113.2	
+96	Klatovy, okres Klatovy, kraj Plzeňský	plzensky kraj													27.5	34.7				78.9		113.2	
+97	Klatovy, okres Klatovy, kraj Plzeňský	plzensky kraj													27.5	34.7				78.9		113.2	
+98	Klatovy, okres Klatovy, kraj Plzeňský	plzensky kraj													27.5	34.7				78.9		113.2	
+99	Sedlčany, okres Příbram, kraj Středočeský	stredocesky kraj	77.4	53.5	66.0		61.9	69.2	61.6	88.8				85.0	82.8	84.4	179.3	125.3	125.3	100.7	65.4		
+100	Milovice, okres Břeclav, kraj Jihomoravský	jihomoravsky kraj																					
+101	Milovice, okres Břeclav, kraj Jihomoravský	jihomoravsky kraj																					
+102	Olomouc, okres Olomouc, kraj Olomoucký	olomoucky kraj																					
+103	Brno, okres Brno-město, kraj Jihomoravský	jihomoravsky kraj																					
+104	Adamov, okres České Budějovice, kraj Jihočeský	jihocesky kraj													100.6	92.3				32.0			
+105	Beroun, okres Beroun, kraj Středočeský	stredocesky kraj	33.6	35.2	22.3		3.0	18.0	53.1	53.4				41.3	87.8	95.0	146.6	84.2	84.2	120.7	27.8		
+106	Dobříš, okres Příbram, kraj Středočeský	stredocesky kraj	64.2	53.0	65.5		44.4	68.8	72.3	88.3				75.6	44.7	48.9	172.0	124.9	124.9	73.8	64.9		
+107	Příbram, okres Příbram, kraj Středočeský	stredocesky kraj	64.2	53.0	65.5		44.4	68.8	72.3	88.3				75.6	44.7	48.9	172.0	124.9	124.9	73.8	64.9		
+108	Štěchovice, okres Strakonice, kraj Jihočeský	jihocesky kraj													37.1	30.2				37.2			
+109	Mníšek pod Brdy, okres Praha-západ, kraj Středočeský	stredocesky kraj	32.0	20.8	33.3		52.9	36.6	40.1	56.1				43.4	80.2	81.8	139.8	92.7	92.7	98.1	32.7		
+110	Křenovice, okres Písek, kraj Jihočeský	jihocesky kraj													66.9	68.5				38.2			
+111	Brno, okres Brno-město, kraj Jihomoravský	jihomoravsky kraj																					
+112	Havířov, okres Karviná, kraj Moravskoslezský	moravskoslezsky kraj																					
+113	Plzeň, okres Plzeň-město, kraj Plzeňský	plzensky kraj													36.4	43.5				107.1		78.3	
+114	Praha, okres Praha, kraj Hlavní město Praha	hlavni mesto praha	1.5	11.7	11.2	12.8	35.2	19.9	24.1	24.0	9.7	6.4	8.6	11.3									
+115	Hodonín, okres Hodonín, kraj Jihomoravský	jihomoravsky kraj																					
+116	Chmelná, okres Benešov, kraj Středočeský	stredocesky kraj	71.4	71.3	84.4		104.0	87.7	55.6	93.5				79.1	166.6	168.2	111.3	130.1	130.1	131.6	78.5		
+117	Moravské Knínice, okres Brno-venkov, kraj Jihomoravský	jihomoravsky kraj																					
+118	Brno, okres Brno-město, kraj Jihomoravský	jihomoravsky kraj																					
+119	Kozlovice, okres Frýdek-Místek, kraj Moravskoslezský	moravskoslezsky kraj																					
+120	Kvíčovice, okres Domažlice, kraj Plzeňský	plzensky kraj													49.7	56.8				120.5		73.0	
+121	Brno, okres Brno-město, kraj Jihomoravský	jihomoravsky kraj																					
+122	Hranice, okres Přerov, kraj Olomoucký	olomoucky kraj																					
+123	Benešov, okres Benešov, kraj Středočeský	stredocesky kraj	46.2	46.1	59.2		78.8	62.4	30.4	68.3				53.9	113.6	115.2	148.1	104.9	104.9	132.1	53.3		
+124	Žatec, okres Louny, kraj Ústecký	ustecky kraj								79.5								83.8	83.8				
+125	Kostelec nad Orlicí, okres Rychnov nad Kněžnou, kraj Královéhradecký	kralovehradecky kraj															34.3						
+126	Praha, Dolní Počernice, okres Praha, kraj Hlavní město Praha	hlavni mesto praha	11.8	20.3	25.4	11.2	50.9	34.5	16.7	24.0	24.2	15.0	12.0	9.6									
+127	Žďár nad Sázavou, okres Žďár nad Sázavou, kraj Vysočina	kraj vysocina																					
+128	Kolín, okres Kolín, kraj Středočeský	stredocesky kraj	69.2	77.7	82.8		108.2	91.9	48.2	79.0				64.5	191.1	168.5	58.8	96.0	96.0	184.9	81.6		
+129	Kolín, okres Kolín, kraj Středočeský	stredocesky kraj	69.2	77.7	82.8		108.2	91.9	48.2	79.0				64.5	191.1	168.5	58.8	96.0	96.0	184.9	81.6		
+130	Kolín, okres Kolín, kraj Středočeský	stredocesky kraj	69.2	77.7	82.8		108.2	91.9	48.2	79.0				64.5	191.1	168.5	58.8	96.0	96.0	184.9	81.6		
+131	Kolín, okres Kolín, kraj Středočeský	stredocesky kraj	69.2	77.7	82.8		108.2	91.9	48.2	79.0				64.5	191.1	168.5	58.8	96.0	96.0	184.9	81.6		
+132	Kolín, okres Kolín, kraj Středočeský	stredocesky kraj	69.2	77.7	82.8		108.2	91.9	48.2	79.0				64.5	191.1	168.5	58.8	96.0	96.0	184.9	81.6		
+133	Kolín, okres Kolín, kraj Středočeský	stredocesky kraj	69.2	77.7	82.8		108.2	91.9	48.2	79.0				64.5	191.1	168.5	58.8	96.0	96.0	184.9	81.6		
+134	Kolín, okres Kolín, kraj Středočeský	stredocesky kraj	69.2	77.7	82.8		108.2	91.9	48.2	79.0				64.5	191.1	168.5	58.8	96.0	96.0	184.9	81.6		
+135	Kolín, okres Kolín, kraj Středočeský	stredocesky kraj	69.2	77.7	82.8		108.2	91.9	48.2	79.0				64.5	191.1	168.5	58.8	96.0	96.0	184.9	81.6		
+136	Ivančice, okres Brno-venkov, kraj Jihomoravský	jihomoravsky kraj																					
+137	Brno, okres Brno-město, kraj Jihomoravský	jihomoravsky kraj																					
+138	Brno, okres Brno-město, kraj Jihomoravský	jihomoravsky kraj																					
+139	Podbořany, okres Louny, kraj Ústecký	ustecky kraj								90.6								104.9	104.9				
+140	Svatobořice-Mistřín, okres Hodonín, kraj Jihomoravský	jihomoravsky kraj																					
+141	Bzenec, okres Hodonín, kraj Jihomoravský	jihomoravsky kraj																					
+142	Hodonín, okres Hodonín, kraj Jihomoravský	jihomoravsky kraj																					
+143	Olomouc, okres Olomouc, kraj Olomoucký	olomoucky kraj																					
+144	Brno, okres Brno-město, kraj Jihomoravský	jihomoravsky kraj																					
+145	Jičín, okres Jičín, kraj Královéhradecký	kralovehradecky kraj															51.0						
+146	Kouřim, okres Kolín, kraj Středočeský	stredocesky kraj	45.4	52.5	65.6		85.2	68.8	28.5	65.4				51.0	147.8	149.4	83.1	82.4	82.4	165.7	57.8		
+147	Kouřim, okres Kolín, kraj Středočeský	stredocesky kraj	45.4	52.5	65.6		85.2	68.8	28.5	65.4				51.0	147.8	149.4	83.1	82.4	82.4	165.7	57.8		
+148	Kouřim, okres Kolín, kraj Středočeský	stredocesky kraj	45.4	52.5	65.6		85.2	68.8	28.5	65.4				51.0	147.8	149.4	83.1	82.4	82.4	165.7	57.8		
+149	Kouřim, okres Kolín, kraj Středočeský	stredocesky kraj	45.4	52.5	65.6		85.2	68.8	28.5	65.4				51.0	147.8	149.4	83.1	82.4	82.4	165.7	57.8		
+150	Kouřim, okres Kolín, kraj Středočeský	stredocesky kraj	45.4	52.5	65.6		85.2	68.8	28.5	65.4				51.0	147.8	149.4	83.1	82.4	82.4	165.7	57.8		
+151	Kouřim, okres Kolín, kraj Středočeský	stredocesky kraj	45.4	52.5	65.6		85.2	68.8	28.5	65.4				51.0	147.8	149.4	83.1	82.4	82.4	165.7	57.8		
+152	Litoměřice, okres Litoměřice, kraj Ústecký	ustecky kraj								48.4								23.5	23.5				
+153	Klokočná, okres Praha-východ, kraj Středočeský	stredocesky kraj	28.6	37.1	42.2		67.6	51.3	17.3	38.3				23.9	150.5	138.2	93.6	53.6	53.6	154.5	41.0		
+154	Ostrava, okres Ostrava-město, kraj Moravskoslezský	moravskoslezsky kraj																					
+155	Karlovy Vary, okres Karlovy Vary, kraj Karlovarský	karlovarsky kraj																				47.6	20.8
+156	Třinec, okres Frýdek-Místek, kraj Moravskoslezský	moravskoslezsky kraj																					
+157	Plaňany, okres Kolín, kraj Středočeský	stredocesky kraj	45.5	54.0	59.1		91.6	75.2	35.5	65.5				51.1	154.2	155.8	73.1	82.5	82.5	172.1	57.9		
+158	Praha, okres Praha, kraj Hlavní město Praha	hlavni mesto praha	1.5	11.7	11.2	12.8	35.2	19.9	24.1	24.0	9.7	6.4	8.6	11.3									
+159	Brno, okres Brno-město, kraj Jihomoravský	jihomoravsky kraj																					
+160	Brno, okres Brno-město, kraj Jihomoravský	jihomoravsky kraj																					
+161	Hradec Králové, okres Hradec Králové, kraj Královéhradecký	kralovehradecky kraj															1.7						
+162	Heřmanice, okres Havlíčkův Brod, kraj Vysočina	kraj vysocina																					
+163	Jičín, okres Jičín, kraj Královéhradecký	kralovehradecky kraj															51.0						
+164	Týniště nad Orlicí, okres Rychnov nad Kněžnou, kraj Královéhradecký	kralovehradecky kraj															41.4						
+165	Mutěnice, okres Strakonice, kraj Jihočeský	jihocesky kraj													43.1	36.1				25.2			
+166	Brno, okres Brno-město, kraj Jihomoravský	jihomoravsky kraj																					
+167	Soběraz, okres Jičín, kraj Královéhradecký	kralovehradecky kraj															50.9						
+168	Tachov, okres Česká Lípa, kraj Liberecký	plzensky kraj													93.7	100.8				164.5		26.7	
+169	Ledenice, okres České Budějovice, kraj Jihočeský	jihocesky kraj													100.6	92.3				32.0			
+170	Příbram, okres Příbram, kraj Středočeský	stredocesky kraj	64.2	53.0	65.5		44.4	68.8	72.3	88.3				75.6	44.7	48.9	172.0	124.9	124.9	73.8	64.9		
+171	Nový Šaldorf-Sedlešovice, okres Znojmo, kraj Jihomoravský	jihomoravsky kraj																					
+172	Nový Šaldorf-Sedlešovice, okres Znojmo, kraj Jihomoravský	jihomoravsky kraj																					
+173	Brumovice, okres Břeclav, kraj Jihomoravský	jihomoravsky kraj																					
+174	Bořetice, okres Břeclav, kraj Jihomoravský	jihomoravsky kraj																					
+175	Červený Kostelec, okres Náchod, kraj Královéhradecký	kralovehradecky kraj															49.4						
+176	Jaroměř, okres Náchod, kraj Královéhradecký	kralovehradecky kraj															25.1						
+177	Praha, okres Praha, kraj Hlavní město Praha	hlavni mesto praha	1.5	11.7	11.2	12.8	35.2	19.9	24.1	24.0	9.7	6.4	8.6	11.3									
+178	Praha, okres Praha, kraj Hlavní město Praha	hlavni mesto praha	1.5	11.7	11.2	12.8	35.2	19.9	24.1	24.0	9.7	6.4	8.6	11.3									
+179	Lhotka, okres Mělník, kraj Středočeský	stredocesky kraj	45.7	57.9	53.7		87.1	71.0	57.3	33.7				36.5	170.0	177.1	123.9	19.7	19.7	173.2	54.8		
+180	Praha, okres Praha, kraj Hlavní město Praha	hlavni mesto praha	1.5	11.7	11.2	12.8	35.2	19.9	24.1	24.0	9.7	6.4	8.6	11.3									
+181	Kolín, okres Kolín, kraj Středočeský	stredocesky kraj	69.2	77.7	82.8		108.2	91.9	48.2	79.0				64.5	191.1	168.5	58.8	96.0	96.0	184.9	81.6		
+182	Kouřim, okres Kolín, kraj Středočeský	stredocesky kraj	45.4	52.5	65.6		85.2	68.8	28.5	65.4				51.0	147.8	149.4	83.1	82.4	82.4	165.7	57.8		
+183	Doubravice nad Svitavou, okres Blansko, kraj Jihomoravský	jihomoravsky kraj																					
+184	Praha, okres Praha, kraj Hlavní město Praha	hlavni mesto praha	1.5	11.7	11.2	12.8	35.2	19.9	24.1	24.0	9.7	6.4	8.6	11.3									
+185	Praha, okres Praha, kraj Hlavní město Praha	hlavni mesto praha	1.5	11.7	11.2	12.8	35.2	19.9	24.1	24.0	9.7	6.4	8.6	11.3									
+186	Dobruška, okres Rychnov nad Kněžnou, kraj Královéhradecký	kralovehradecky kraj															41.4						
+187	Praha, okres Praha, kraj Hlavní město Praha	hlavni mesto praha	1.5	11.7	11.2	12.8	35.2	19.9	24.1	24.0	9.7	6.4	8.6	11.3									
+188	Krásné Údolí, okres Karlovy Vary, kraj Karlovarský	karlovarsky kraj																				47.6	20.8
+189	Frenštát pod Radhoštěm, okres Nový Jičín, kraj Moravskoslezský	moravskoslezsky kraj																					
+190	Prostějov, okres Prostějov, kraj Olomoucký	olomoucky kraj																					
+191	Světlá, okres Blansko, kraj Jihomoravský	jihomoravsky kraj																					
+192	Slavkov u Brna, okres Vyškov, kraj Jihomoravský	jihomoravsky kraj																					
+193	Brno, okres Brno-město, kraj Jihomoravský	jihomoravsky kraj																					
+194	Čáslav, okres Kutná Hora, kraj Středočeský	stredocesky kraj	80.2	88.7	93.8		119.2	102.9	47.5	89.9				75.5	202.1	168.3	60.6	106.9	106.9	184.7	92.6		
+195	Planá nad Lužnicí, okres Tábor, kraj Jihočeský	jihocesky kraj													102.5	104.1				83.6			
+196	Sokolov, okres Sokolov, kraj Karlovarský	karlovarsky kraj																				31.4	2.3
+197	Havlíčkův Brod, okres Havlíčkův Brod, kraj Vysočina	kraj vysocina																					
+198	Praha 8, okres Praha, kraj Hlavní město Praha	hlavni mesto praha	7.3	19.6	17.3	15.5	41.2	24.4	26.9	18.6	18.4	12.1	11.0	5.8									
+199	Luštěnice, okres Mladá Boleslav, kraj Středočeský	stredocesky kraj	61.4	71.2	71.0		94.9	78.1	62.8	68.0				53.6	177.8	172.3	101.2	57.0	57.0	188.6	75.0		
+200	Nižbor, okres Beroun, kraj Středočeský	stredocesky kraj	33.6	35.2	22.3		3.0	18.0	53.1	53.4				41.3	87.8	95.0	146.6	84.2	84.2	120.7	27.8		
+201	Dřínov, okres Kladno, kraj Středočeský	stredocesky kraj	48.0	55.9	43.2		59.2	43.0	73.7	34.7				48.2	142.0	149.2	153.6	38.5	38.5	166.3	48.6		
+202	Hradec Králové, okres Hradec Králové, kraj Královéhradecký	kralovehradecky kraj															1.7						
+203	Praha, Holešovice, okres Praha, kraj Hlavní město Praha	hlavni mesto praha	5.5	15.1	13.6	16.2	37.6	20.8	27.5	20.2	13.1	9.7	12.0	7.4									
+204	Háj ve Slezsku, okres Opava, kraj Moravskoslezský	moravskoslezsky kraj																					
+205	Kopřivnice, okres Nový Jičín, kraj Moravskoslezský	moravskoslezsky kraj																					
+206	Přezletice, okres Praha-východ, kraj Středočeský	stredocesky kraj	28.6	37.1	42.2		67.6	51.3	17.3	38.3				23.9	150.5	138.2	93.6	53.6	53.6	154.5	41.0		
+207	Dubňany, okres Hodonín, kraj Jihomoravský	jihomoravsky kraj																					
+208	Líšťany, okres Plzeň-sever, kraj Plzeňský	plzensky kraj													66.4	73.5				137.1		53.0	
+209	Plzeň, okres Plzeň-město, kraj Plzeňský	plzensky kraj													36.4	43.5				107.1		78.3	
+210	Dlouhá Ves, okres Havlíčkův Brod, kraj Vysočina	kraj vysocina																					
+211	Praha 11, Háje, okres Praha, kraj Hlavní město Praha	hlavni mesto praha	8.3	14.0	19.0	2.4	44.5	28.1	16.0	32.6	17.8	8.6	3.2	18.2									
+212	Úhonice, okres Praha-západ, kraj Středočeský	stredocesky kraj	26.4	28.1	15.2		17.4	9.5	45.9	46.2				34.1	100.2	107.4	139.4	77.1	77.1	138.5	20.6		
+213	Dražůvky, okres Hodonín, kraj Jihomoravský	jihomoravsky kraj																					
+214	Sokolov, okres Sokolov, kraj Karlovarský	karlovarsky kraj																				31.4	2.3
+215	Třinec, okres Frýdek-Místek, kraj Moravskoslezský	moravskoslezsky kraj																					
+216	Praha, okres Praha, kraj Hlavní město Praha	hlavni mesto praha	1.5	11.7	11.2	12.8	35.2	19.9	24.1	24.0	9.7	6.4	8.6	11.3									
+217	Praha, okres Praha, kraj Hlavní město Praha	hlavni mesto praha	1.5	11.7	11.2	12.8	35.2	19.9	24.1	24.0	9.7	6.4	8.6	11.3									
+218	Praha, okres Praha, kraj Hlavní město Praha	hlavni mesto praha	1.5	11.7	11.2	12.8	35.2	19.9	24.1	24.0	9.7	6.4	8.6	11.3									
+219	Krásná Hora nad Vltavou, okres Příbram, kraj Středočeský	stredocesky kraj	77.4	66.2	78.7		68.6	82.0	85.5	101.5				88.8	73.3	74.9	185.2	138.1	138.1	69.7	78.1		
+220	Holedeč, okres Louny, kraj Ústecký	ustecky kraj								79.3								83.6	83.6				
+221	Holedeč, okres Louny, kraj Ústecký	ustecky kraj								79.3								83.6	83.6				
+222	Mikulov, okres Břeclav, kraj Jihomoravský	jihomoravsky kraj																					
+223	Kdyně, okres Domažlice, kraj Plzeňský	plzensky kraj													58.2	65.3				110.2		72.3	
+224	Ostrava, okres Ostrava-město, kraj Moravskoslezský	moravskoslezsky kraj																					
+225	Opava, okres Opava, kraj Moravskoslezský	moravskoslezsky kraj																					
+226	Ostrava, okres Ostrava-město, kraj Moravskoslezský	moravskoslezsky kraj																					
+227	Smečno, okres Kladno, kraj Středočeský	stredocesky kraj	41.6	49.5	36.8		52.8	31.0	67.3	40.8				54.3	135.7	142.8	159.7	55.0	55.0	159.9	42.2		
+228	Chomutov, okres Chomutov, kraj Ústecký	ustecky kraj								91.8								86.8	86.8				
+229	Klentnice, okres Břeclav, kraj Jihomoravský	jihomoravsky kraj																					
+230	Brno, okres Brno-město, kraj Jihomoravský	jihomoravsky kraj																					
+231	Bučovice, okres Vyškov, kraj Jihomoravský	jihomoravsky kraj																					
+232	Kostelec nad Orlicí, okres Rychnov nad Kněžnou, kraj Královéhradecký	kralovehradecky kraj															34.3						
+233	Klatovy, okres Klatovy, kraj Plzeňský	plzensky kraj													27.5	34.7				78.9		113.2	
+234	Jičín, okres Jičín, kraj Královéhradecký	kralovehradecky kraj															51.0						
+235	Hořín, okres Mělník, kraj Středočeský	stredocesky kraj	49.7	62.0	57.8		80.5	64.3	61.4	27.1				40.6	163.4	170.5	146.1	14.7	14.7	177.2	58.9		
+236	Hořín, okres Mělník, kraj Středočeský	stredocesky kraj	49.7	62.0	57.8		80.5	64.3	61.4	27.1				40.6	163.4	170.5	146.1	14.7	14.7	177.2	58.9		
+237	Sedlečko u Soběslavě, okres Tábor, kraj Jihočeský	jihocesky kraj													113.4	114.9				72.3			
+238	Horní Domaslavice, okres Frýdek-Místek, kraj Moravskoslezský	moravskoslezsky kraj																					
+239	Háj ve Slezsku, okres Opava, kraj Moravskoslezský	moravskoslezsky kraj																					
+240	Praha, Háje, okres Praha, kraj Hlavní město Praha	hlavni mesto praha	9.6	16.5	21.6	0.0	47.0	30.7	17.2	30.7	20.4	11.1	4.4	16.3									
+241	Praha 8, okres Praha, kraj Hlavní město Praha	hlavni mesto praha	7.3	19.6	17.3	15.5	41.2	24.4	26.9	18.6	18.4	12.1	11.0	5.8									
+242	Praha, Prosek, okres Praha, kraj Hlavní město Praha	hlavni mesto praha	9.9	24.3	18.9	16.1	42.9	26.1	21.6	17.0	20.1	19.0	16.0	3.1									
+243	Třeboň, okres Jindřichův Hradec, kraj Jihočeský	jihocesky kraj													131.6	133.1				88.1			
+244	Brno, okres Brno-město, kraj Jihomoravský	jihomoravsky kraj																					
+245	Nový Jičín, okres Nový Jičín, kraj Moravskoslezský	moravskoslezsky kraj																					
+246	Roudnice nad Labem, okres Litoměřice, kraj Ústecký	ustecky kraj								28.2								10.8	10.8				
+247	Čejov, okres Pelhřimov, kraj Vysočina	kraj vysocina																					
+248	Praha, Vysočany, okres Praha, kraj Hlavní město Praha	hlavni mesto praha	8.5	23.3	19.7	15.1	43.6	26.8	20.6	19.5	17.3	13.9	12.2	4.4									

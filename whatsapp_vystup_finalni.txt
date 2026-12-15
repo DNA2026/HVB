@@ -1,309 +1,151 @@
-1. Praha, Modřany, okres Praha, kraj Hlavní město Praha
-~2.2 km | Jelínek (PHA) | 
-https://reality.bazos.cz/inzerat/227716318/prodej-investicniho-bytu-3kk-68m2-v-praze-4.php
+1. Praha, Hlubočepy, okres Praha, kraj Hlavní město Praha
+~4.2 km | Reindlová | 
+https://reality.idnes.cz/detail/prodej/byt/praha-5-voskovcova/6b2010c79efa715b0407b897/
 
-2. Sokolov, okres Sokolov, kraj Karlovarský
-Tel: +420 721 711 488
-~2.3 km | Gorash | 
-https://reality.bazos.cz/inzerat/227687948/prodej-nemovitosti.php
-
-3. Praha, Zbraslav, okres Praha, kraj Hlavní město Praha
-Tel: +420 739 342 954
-~3.2 km | Jelínek (PHA) | 
-https://reality.bazos.cz/inzerat/227687329/prodej-stavebni-pozemek-praha-zbraslav-prodano.php
-
-4. Praha, Vysočany, okres Praha, kraj Hlavní město Praha
-Tel: +420 723 184 242
-~4.4 km | Trefilová | 
-https://reality.bazos.cz/inzerat/227700289/prodej-bytu-3kk-781m-terasa-148m-1-garazove-stani.php
-
-5. Praha 9, Kbely, okres Praha, kraj Hlavní město Praha
+2. Praha 9, Vysočany, okres Praha, kraj Hlavní město Praha
+Tel: +420 777 641 110
 ~4.8 km | Trefilová | 
-https://reality.bazos.cz/inzerat/227597104/garaz-praha-9-kbely-ulice-ulibicka-hornopocernicka.php
+https://reality.bazos.cz/inzerat/227719804/garazove-stani-praha-9-vysocany-hloubetin.php
 
-6. Praha, Vršovice, okres Praha, kraj Hlavní město Praha
-~5.2 km | Malík | 
-https://reality.bazos.cz/inzerat/227711373/garazove-stani-garaz-centrum-prahy-praha-vrsovice.php
+3. Praha, Libeň, okres Praha, kraj Hlavní město Praha
+~5.6 km | Trefilová | 
+https://reality.bazos.cz/inzerat/227743619/stanek-u-nemocnice-praha-8.php
 
-7. Praha, Kunratice, okres Praha, kraj Hlavní město Praha
-Tel: +420 608 731 507
+4. Praha, okres Praha, kraj Hlavní město Praha
+Tel: +420 608 762 728
 ~6.4 km | Reindlová | 
-https://reality.bazos.cz/inzerat/227676682/praha-prodej-velkoryseho-bytu-2kk-ulice-k-vaclavce.php
+https://reality.bazos.cz/inzerat/227751948/byt-31.php
 
-8. Praha, Vinohrady, okres Praha, kraj Hlavní město Praha
-~6.9 km | Malík | 
-https://www.annonce.cz/inzerat/bj-praha--vinohrady-90305083-wna397.html
+5. Pačejov, okres Klatovy, kraj Plzeňský
+~9.6 km | Jelínek (PLZ) | 
+https://reality.bazos.cz/inzerat/227735524/kousek-prirody-na-prodej-2-967-m-u-lesa-strazovice-u-pac.php
 
-9. Praha, Vinoř, okres Praha, kraj Hlavní město Praha
-~7.3 km | Trefilová | 
-https://reality.bazos.cz/inzerat/227597088/byt-prezletice-nebo-vinor.php
+6. Praha, Břevnov, okres Praha, kraj Hlavní město Praha
+~9.9 km | Reindlová | 
+https://reality.bazos.cz/inzerat/227737188/2kk-brevnov-nadherna-lokalita-vyhled-do-zelene.php
 
-10. Praha, Lipence, okres Praha, kraj Hlavní město Praha
-Tel: +420 606 633 659
-~8.1 km | Jelínek (PHA) | 
-https://www.sreality.cz/detail/prodej/pozemek/bydleni/praha-lipence-jilovistska/1999921228
+7. Praha 8, Bohnice, okres Praha, kraj Hlavní město Praha
+~11.0 km | Malík | 
+https://reality.bazos.cz/inzerat/227759023/prodam-31-praha-8-po-rekonstrukci-osobni-vl.php
 
-11. Praha, Radotín, okres Praha, kraj Hlavní město Praha
-Tel: +420 603 484 213
-~9.4 km | Jelínek (PHA) | 
-https://www.sreality.cz/detail/prodej/dum/vicegeneracni-dum/praha-radotin-strazovska/3891617868
+8. Praha, Hostavice, okres Praha, kraj Hlavní město Praha
+Tel: +420 792 433 637
+~12.8 km | Motl | 
+https://www.sreality.cz/detail/prodej/byt/3+kk/praha-hostavice-ceskobrodska/1255170124
 
-12. Měchenice, okres Praha-západ, kraj Středočeský
-~9.5 km | Modrý | 
-https://reality.bazos.cz/inzerat/227657669/prodam-chatu-21-praha-zapad-mechenice.php
+9. Praha 1, Staré Město, okres Praha, kraj Hlavní město Praha
+~13.4 km | Flieger | 
+https://www.annonce.cz/inzerat/bj-praha-stare-mesto-90342691-wawquu.html
 
-13. Líšnice, okres Praha-západ, kraj Středočeský
-Tel: +420 739 342 954
-~9.5 km | Modrý | 
-https://reality.bazos.cz/inzerat/227687832/prodej-stavebni-pozemek-lisnice-praha-zapad.php
+10. Broumov, okres Tachov, kraj Plzeňský
+~15.5 km | Pechanová (KV) | 
+https://reality.bazos.cz/inzerat/227742654/prodej-rovinateho-stavebniho-pozemku-5-987-m-se-stavbou.php
 
-14. Petrov, okres Praha-západ, kraj Středočeský
-~9.5 km | Modrý | 
-https://nemovitosti-reality.hyperinzerce.cz/domy-prodej/inzerat/85890100363592377972-prodam-chatu-pozemek-nabidka-stredocesky-kraj
+11. Praha, Zbraslav, okres Praha, kraj Hlavní město Praha
+~17.2 km | Flieger | 
+https://www.sreality.cz/detail/prodej/byt/3+1/praha-zbraslav-tunelaru/1261723724
 
-15. Praha, Dejvice, okres Praha, kraj Hlavní město Praha
-Tel: +420 602 326 133
-~10.1 km | Reindlová | 
-https://www.sreality.cz/detail/prodej/byt/3+1/praha-dejvice-na-zavadilce/3839651916
-
-16. Praha, okres Praha, kraj Hlavní město Praha
-Tel: +420 737 509 539
-~11.2 km | Flieger | 
-https://reality.bazos.cz/inzerat/227638480/prevod-clenstvi-v-bytovem-druzstvu-v-praze.php
-
-17. Praha, Stodůlky, okres Praha, kraj Hlavní město Praha
-~11.6 km | Reindlová | 
-https://www.sreality.cz/detail/prodej/byt/2+kk/praha-stodulky-svitakova/695492684
-
-18. Praha 14, Černý Most, okres Praha, kraj Hlavní město Praha
-~12.9 km | Motl | 
-https://reality.bazos.cz/inzerat/227630565/prodej-bytu-2kk-38-m-praha-14-cerny-most-trytova.php
-
-19. Praha 9, Libeň, okres Praha, kraj Hlavní město Praha
-~13.0 km | Reindlová | 
-https://reality.bazos.cz/inzerat/227647968/byt-praha-liben-1kk-29-m.php
-
-20. Praha 10, okres Praha, kraj Hlavní město Praha
-~14.1 km | Flieger | 
-https://reality.bazos.cz/inzerat/227632418/prodam-zdenou-garaz-18-m-praha-10-novobohdalecka.php
-
-21. Hořín, okres Mělník, kraj Středočeský
-~14.7 km | Kalkus | 
-https://reality.bazos.cz/inzerat/227623523/garaz-za-kuflandem.php
-
-22. Řepín, okres Mělník, kraj Středočeský
-~14.7 km | Kalkus | 
-https://reality.bazos.cz/inzerat/227678634/garaz-sklad-dilna-repin-36-m2.php
-
-23. Tuhaň, okres Mělník, kraj Středočeský
-~14.7 km | Kalkus | 
-https://reality.bazos.cz/inzerat/227684961/podam-pole-ku-tuhan-okr-melnik.php
-
-24. Mělník, okres Mělník, kraj Středočeský
-~14.7 km | Kalkus | 
-https://reality.bazos.cz/inzerat/227687119/prodam-pozemky.php
-
-25. Vysoká, okres Mělník, kraj Středočeský
-~14.9 km | Kalkus | 
-https://reality.bazos.cz/inzerat/227687111/prodam-pozemky.php
-
-26. Neurazy, okres Plzeň-jih, kraj Plzeňský
-~15.2 km | Jelínek (PLZ) | 
-https://reality.bazos.cz/inzerat/227626180/prodej-louky-1-823-m-neurazy.php
-
-27. Praha 5, Smíchov, okres Praha, kraj Hlavní město Praha
-~15.8 km | Motl | 
-https://reality.bazos.cz/inzerat/227659540/prodej-bytu-3kk-s-lodzii-a-sklepem-praha-5-strahov.php
-
-28. Zeleneč, okres Praha-východ, kraj Středočeský
+12. Zlonín, okres Praha-východ, kraj Středočeský
 ~17.3 km | Havlík | 
-https://reality.bazos.cz/inzerat/227594582/prodej-pozemku-pro-bydleni-857-m2-jenstejn.php
+https://reality.bazos.cz/inzerat/227737255/prodej-pozemku-zlonin.php
 
-29. Světice, okres Praha-východ, kraj Středočeský
+13. Šestajovice, okres Praha-východ, kraj Středočeský
+Tel: +420 702 343 193
 ~17.3 km | Havlík | 
-https://reality.bazos.cz/inzerat/227618689/prodej-pozemku-1042-m2-ve-sveticich.php
+https://reality.idnes.cz/detail/prodej/dum/sestajovice/6b1fb302bf8a1fcd2f046608/
 
-30. Praha, Bohnice, okres Praha, kraj Hlavní město Praha
-Tel: +420 795 547 020
-~18.4 km | Reindlová | 
-https://www.annonce.cz/inzerat/prodej-bytu-3-kk-57-m-90329107-wgjgtz.html
+14. Praha, Troja, okres Praha, kraj Hlavní město Praha
+~18.2 km | Motl | 
+https://www.sreality.cz/detail/prodej/byt/2+kk/praha-troja-vresova/2082758732
 
-31. Nová Role, okres Karlovy Vary, kraj Karlovarský kraj
-Tel: +420 773 105 106
-~20.8 km | Gorash | 
-https://www.sreality.cz/detail/prodej/pozemek/zahrada/nova-role/1584685132
+15. Velké Přílepy, okres Praha-západ, Středočeský kraj
+Tel: +420 728 272 805
+~19.8 km | Šišková | 
+https://reality.bazos.cz/inzerat/227728670/rd-41-6km-od-velkych-prilep-v-okrese-praha-zapad.php
 
-32. Nejdek, okres Karlovy Vary, kraj Karlovarský
-Tel: +420 722 135 805
-~20.8 km | Gorash | 
-https://reality.bazos.cz/inzerat/227715305/byt-21-65m2-nejdek-jagagarina.php
+16. Mníšek pod Brdy, okres Praha-západ, kraj Středočeský
+~20.8 km | Jelínek (PHA) | 
+https://reality.bazos.cz/inzerat/227736822/pozemek-mnisek-pod-brdy.php
 
-33. Velké Přílepy, okres Praha-západ, kraj Středočeský
-~21.1 km | Modrý | 
-https://reality.bazos.cz/inzerat/227649906/rd-41-6km-od-velkych-prilep-v-okrese-praha-zapad.php
+17. Kraslice, okres Sokolov, kraj Karlovarský
+Tel: +420 776 660 466
+~23.7 km | Gorash | 
+https://reality.bazos.cz/inzerat/227753305/prodej-bytu-21-kraslice-ul-b-smetany.php
 
-34. Praha, Letňany, okres Praha, kraj Hlavní město Praha
-~21.2 km | Flieger | 
-https://www.annonce.cz/inzerat/bj-praha--letnany-2-kk-90305065-wmg4rj.html
+18. Zdiby, okres Praha-východ, kraj Středočeský
+~23.9 km | Trefilová | 
+https://reality.bazos.cz/inzerat/227729722/zdibybrnkypraha-1537m-projekt-stavebni-povoleni.php
 
-35. Brandýs nad Labem-Stará Boleslav, okres Praha-východ, kraj Středočeský
-Tel: +420 602 770 840
-~22.0 km | Šišková | 
-https://reality.bazos.cz/inzerat/227663496/augustina-lukese-2708-12.php
+19. Nehvizdy, okres Praha-východ, kraj Středočeský
+Tel: +420 724 757 919
+~23.9 km | Trefilová | 
+https://www.sreality.cz/detail/prodej/byt/2+kk/nehvizdy-nehvizdy-prazska/3732672588
 
-36. Praha, Žižkov, okres Praha, kraj Hlavní město Praha
-Tel: +420 739 129 609
-~22.8 km | Modrý | 
-https://www.sreality.cz/detail/prodej/byt/1+kk/praha-zizkov-hartigova/1126457420
+20. Neratovice, okres Mělník, kraj Středočeský
+Tel: +420 736 734 079
+~28.0 km | Kalkus | 
+https://www.sreality.cz/detail/prodej/byt/2+1/neratovice-neratovice-hrubinova/3548074060
 
-37. Lužec nad Vltavou, okres Mělník, kraj Středočeský
-~23.1 km | Růžička | 
-https://reality.bazos.cz/inzerat/227680340/dum-66-na-patro-ze-sip-panelu.php
+21. Slapy, okres Praha-západ, kraj Středočeský
+~28.1 km | Jelínek (PHA) | 
+https://reality.bazos.cz/inzerat/227744887/rekreacni-chata-u-slap.php
 
-38. Litoměřice, okres Litoměřice, kraj Ústecký
-Tel: +420 773 200 404
-~23.5 km | Kalkus | 
-https://reality.bazos.cz/inzerat/227680388/obcerstvovaci-stanek.php
+22. Zásmuky, okres Kolín, kraj Středočeský
+~29.3 km | Havlík | 
+https://reality.bazos.cz/inzerat/227746444/novostavba.php
 
-39. Kočov, okres Tachov, kraj Plzeňský
-~26.7 km | Pechanová (KV) | 
-https://reality.bazos.cz/inzerat/227691101/usti-nad-mzi-pozemek-primo-na-brehu-reky-mze.php
-
-40. Praha, Zličín, okres Praha, kraj Hlavní město Praha
-~29.0 km | Motl | 
-https://reality.bazos.cz/inzerat/227657039/prodej-bytu-1kk-praha-zlicin.php
-
-41. Benešov, okres Benešov, kraj Středočeský
-~30.4 km | Havlík | 
-https://reality.bazos.cz/inzerat/227647131/pronajem-garaze-benesov-u-prahy.php
-
-42. Zálezlice, okres Mělník, kraj Středočeský
-~30.5 km | Kalkus | 
-https://www.annonce.cz/inzerat/prodam-stavebni-pozemek-90319465-w3256h.html
-
-43. Netvořice, okres Benešov, kraj Středočeský
-Tel: +420 603 243 537
-~32.0 km | Jelínek (PHA) | 
-https://reality.bazos.cz/inzerat/227648073/netvorice-16-000-m2-na-dum-pro-seniory-nebo-rd.php
-
-44. Kladno, okres Kladno, kraj Středočeský
+23. Kladno, okres Kladno, kraj Středočeský
 ~32.2 km | Šišková | 
-https://reality.bazos.cz/inzerat/227627125/prodam-garazove-stani-kladno-parizska.php
+https://reality.bazos.cz/inzerat/227758592/prodej-druzstevni-garaze-kladno-krocehlavy-ul-armenska.php
 
-45. Kostelec nad Labem, okres Mělník, kraj Středočeský
-~32.5 km | Růžička | 
-https://www.annonce.cz/inzerat/prodam-dum-v-kostelci-90318017-wbcgxk.html
+24. Kornatice, okres Rokycany, kraj Plzeňský
+Tel: +420 722 513 899
+~34.3 km | Jelínek (PLZ) | 
+https://www.sreality.cz/detail/prodej/dum/chalupa/kornatice/2004570188
 
-46. Velvary, okres Kladno, kraj Středočeský kraj
-Tel: +420 739 035 282
-~34.1 km | Růžička | 
-https://reality.bazos.cz/inzerat/227678383/prodej-rodinneho-domu-zapocata-realizace.php
-
-47. Klatovy, okres Klatovy, kraj Plzeňský
+25. Klatovy, okres Klatovy, kraj Plzeňský
 ~34.7 km | Jelínek (PLZ) | 
-https://reality.bazos.cz/inzerat/227620483/stavebni-pozemek-u-potoka-3-572-m-blizanovy.php
+https://reality.bazos.cz/inzerat/227731362/vyjimecny-stavebni-pozemek-na-polosamote-v-lese-853-m.php
 
-48. Vojtanov, okres Cheb, kraj Karlovarský
-~35.7 km | Gorash | 
-https://www.sreality.cz/detail/prodej/dum/rodinny/vojtanov/3013959756
-
-49. Vodňany, okres Strakonice, kraj Jihočeský
-Tel: +420 606 817 388
-~36.1 km | Jelínek (PLZ) | 
-https://reality.bazos.cz/inzerat/227719553/prodame-pozemek-urceny-k-zastavbe-v-jiznich-cechach.php
-
-50. Malenice, okres Strakonice, kraj Jihočeský
-Tel: +420 721 934 702
-~36.1 km | Jelínek (PLZ) | 
-https://www.sreality.cz/detail/prodej/dum/rodinny/malenice/4064567372
-
-51. Strakonice, okres Strakonice, Jihočeský kraj
-Tel: +420 774 253 629
-~36.1 km | Jelínek (PLZ) | 
-https://reality.bazos.cz/inzerat/227710714/prodej-garaze-strakonice-za-hrbitovem.php
-
-52. Odolena Voda, okres Praha-východ, kraj Středočeský
-~36.7 km | Havlík | 
-https://reality.bazos.cz/inzerat/227638636/spoluvlastnicky-podil-na-pozemku.php
-
-53. Skalná, okres Cheb, kraj Karlovarský
-Tel: +420 774 406 352
-~37.0 km | Gorash | 
-https://reality.bazos.cz/inzerat/227624784/prodej-nemovitosti-skalna-u-chebu-byty-nebo-komercni.php
-
-54. Líbeznice, okres Praha-východ, kraj Středočeský
-Tel: +420 606 259 030
+26. Mukařov, okres Praha-východ, kraj Středočeský
+Tel: +420 739 101 499
 ~37.1 km | Jelínek (PHA) | 
-https://www.sreality.cz/detail/prodej/dum/rodinny/libeznice-libeznice-nedvedova/3034931276
+https://www.sreality.cz/detail/prodej/dum/rodinny/mukarov-srbin-akatova/3234095180
 
-55. Praha, Libeň, okres Praha, kraj Hlavní město Praha
-Tel: +420 608 824 759
-~41.0 km | Pechanová (SČ) | 
-https://www.sreality.cz/detail/prodej/byt/1+1/praha-liben-sokolovska/3916718156
+27. Stříbro, okres Tachov, kraj Plzeňský
+~41.3 km | Pechanová (KV) | 
+https://reality.bazos.cz/inzerat/227760845/rd-stribro.php
 
-56. Chocerady, okres Benešov, kraj Středočeský
-~41.4 km | Jelínek (PHA) | 
-https://www.annonce.cz/inzerat/samota-v-lese-35-minut-90328895-w9ezs9.html
-
-57. Nymburk, okres Nymburk, kraj Středočeský
+28. Nymburk, okres Nymburk, kraj Středočeský
+Tel: +420 601 015 225
 ~43.3 km | Havlík | 
-https://reality.bazos.cz/inzerat/227655929/prodam-byt-11-34m2-ulvitkovicka-nymburk.php
+https://reality.bazos.cz/inzerat/227727983/apartmanovy-dum-na-ostrove-vir-chorvarsko.php
 
-58. Plzeň, okres Plzeň-město, kraj Plzeňský
-Tel: +420 774 966 809
+29. Plzeň, okres Plzeň-město, kraj Plzeňský
+Tel: +420 777 664 220
 ~43.5 km | Jelínek (PLZ) | 
-https://reality.bazos.cz/inzerat/227680919/prodam-zahradu-v-plzni.php
+https://reality.bazos.cz/inzerat/227764242/prodej-bytu-1kk-plzen-bolevec-tachovska.php
 
-59. Vojovice, okres Plzeň-jih, kraj Plzeňský
-~43.5 km | Jelínek (PLZ) | 
-https://reality.bazos.cz/inzerat/227659649/komercni-objekt-sklad-prodejna.php
-
-60. Vidžín, okres Plzeň-sever, kraj Plzeňský
-~43.5 km | Jelínek (PLZ) | 
-https://reality.bazos.cz/inzerat/227688853/pozemek-1-500-m-sad-pastvina-drobne-hospodarstvi.php
-
-61. Rokycany, okres Rokycany, kraj Plzeňský
+30. Skořice, okres Rokycany, kraj Plzeňský
+Tel: +420 605 222 522
 ~43.8 km | Jelínek (PLZ) | 
-https://www.annonce.cz/inzerat/komercni-pozemek-90332249-w3g6sx.html
+https://www.sreality.cz/detail/prodej/pozemek/bydleni/skorice/1299927116
 
-62. Červené Pečky, okres Kolín, kraj Středočeský
-Tel: +420 732 416 634
-~44.3 km | Havlík | 
-https://reality.bazos.cz/inzerat/227676294/prodej-pole-9510-m2-cervene-pecky.php
+31. Hlízov, okres Kutná Hora, kraj Středočeský
+~47.5 km | Havlík | 
+https://reality.bazos.cz/inzerat/227747372/mve-mala-vodni-elektrarna.php
 
-63. Vlašim, Domašín, okres Benešov, kraj Středočeský
-Tel: +420 739 283 100
-~46.1 km | Jelínek (PHA) | 
-https://reality.bazos.cz/inzerat/227716644/prodam-byt-21-54m2-vlasim-domasin.php
+32. Čáslav, okres Kutná Hora, kraj Středočeský kraj
+Tel: +420 773 700 415
+~47.5 km | Havlík | 
+https://reality.bazos.cz/inzerat/227751664/byt-21-caslav.php
 
-64. Tišice, okres Mělník, kraj Středočeský
-~47.1 km | Havlík | 
-https://reality.bazos.cz/inzerat/227601096/stavebni-pozemek-v-klidne-casti-obce-kozly.php
-
-65. Kolín, okres Kolín, kraj Středočeský
+33. Kolín, okres Kolín, kraj Středočeský
 Tel: +420 603 950 022
 ~48.2 km | Havlík | 
-https://reality.bazos.cz/inzerat/227708451/zahrada-domecek-stavpozemek-bydleni.php
+https://reality.bazos.cz/inzerat/227749197/prodavam-pozemek.php
 
-66. Kolín, okres Kolín, Středočeský kraj
-Tel: +420 603 950 022
-~48.2 km | Havlík | 
-https://reality.bazos.cz/inzerat/227702038/pozemek-kestavbe-zahradachatka.php
-
-67. Kněžice, okres Nymburk, kraj Středočeský
-~49.2 km | Trefilová | 
-https://reality.bazos.cz/inzerat/227695654/pozemek-na-prodej.php
-
-68. Benátky nad Jizerou, okres Mladá Boleslav, kraj Středočeský
-~50.1 km | Šišková | 
-https://www.annonce.cz/inzerat/bj-benatky-nad-jizerou-90316361-wy2pac.html
-
-69. Tři Dvory, okres Kolín, kraj Středočeský
-~52.4 km | Havlík | 
-https://reality.bazos.cz/inzerat/227668348/byt-31-tri-dvory.php
-
-70. Grunta, okres Kolín, Středočeský kraj
-Tel: +420 722 128 698
-~56.4 km | Havlík | 
-https://www.sreality.cz/detail/prodej/pozemek/sady-vinice/grunta/601186380
+34. Český Brod, okres Kolín, kraj Středočeský
+~51.9 km | Šišková | 
+https://reality.bazos.cz/inzerat/227750371/byt-2kk.php
 

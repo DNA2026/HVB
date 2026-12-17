@@ -981,7 +981,7 @@ def odeslat_automatically_report():
         is_morning_window = (current_hour == 4) or (current_hour == 5 and current_minute <= 30)
 
         if is_morning_window:
-            copy_emails = ['libor.manda@gmail.com']
+            copy_emails = ['pzvonicek@hvbreal.cz']
             print(f"🕒 Detekováno ranní okno ({now_prague.strftime('%H:%M')}). Kopie bude odeslána.")
         else:
             copy_emails = []

@@ -1,11 +1,11 @@
 Dobrý den,
 
-posílám shrnutí dnešního zpracování inzerátů ze dne 18.12.2026.
+posílám shrnutí dnešního zpracování inzerátů ze dne 21.12.2026.
 
 Statistiky:
-- Celkem nalezeno: 43
-- Úspěšně exportováno: 15
-- Odfiltrováno (mimo dosah/duplicity): 28
+- Celkem nalezeno: 124
+- Úspěšně exportováno: 45
+- Odfiltrováno (mimo dosah/duplicity): 79
 
 Detailní report a interaktivní mapa jsou k dispozici v příloze nebo na níže uvedeném odkazu:
 https://dna2026.github.io/HVB/Dashboard.html
